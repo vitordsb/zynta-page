@@ -1,0 +1,137 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0B0F2C;
+  --bg-alt: #141A40;
+  --gold: #E5B53C;
+  --gold-soft: #F0C95E;
+  --cream: #F6F1E4;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--cream);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-feature-settings: "ss01", "cv11";
+  letter-spacing: -0.005em;
+}
+
+::selection {
+  background: var(--gold);
+  color: var(--bg);
+}
+
+.container-x {
+  @apply mx-auto w-full max-w-[1280px] px-6 md:px-10;
+}
+
+/* Display: Sora — friendly geometric */
+.h-display {
+  @apply font-display font-semibold;
+  letter-spacing: -0.025em;
+  line-height: 1.02;
+}
+
+/* Eyebrow: small, tighter, friendlier */
+.text-eyebrow {
+  @apply font-sans text-[0.78rem] font-semibold uppercase text-gold;
+  letter-spacing: 0.06em;
+}
+
+.text-eyebrow--muted {
+  @apply font-sans text-[0.78rem] font-medium uppercase text-cream/55;
+  letter-spacing: 0.06em;
+}
+
+/* Section title used across pages */
+.section-title {
+  @apply font-display font-semibold text-cream;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  font-size: clamp(2.2rem, 5vw, 4.4rem);
+}
+
+.section-title--gold {
+  @apply section-title text-gold;
+}
+
+.section-title--dark {
+  @apply font-display font-semibold text-navy-900;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  font-size: clamp(2.2rem, 5vw, 4.4rem);
+}
+
+.section-sub {
+  @apply font-sans text-sm text-cream/60;
+}
+
+.section-sub--dark {
+  @apply font-sans text-sm text-navy-900/60;
+}
+
+/* Buttons */
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-all duration-300;
+}
+
+.btn-primary {
+  @apply btn bg-gold text-navy-900 hover:bg-gold-400 hover:-translate-y-0.5 hover:shadow-[0_18px_40px_-12px_rgba(229,181,60,0.5)];
+}
+
+.btn-outline {
+  @apply btn border border-cream/20 text-cream hover:border-gold hover:text-gold;
+}
+
+.btn-outline-dark {
+  @apply btn border border-navy-900/20 text-navy-900 hover:border-gold hover:text-navy-900;
+}
+
+/* Pill label */
+.pill-label {
+  @apply inline-flex items-center justify-center rounded-full border border-current px-5 py-2 font-display text-xs font-medium uppercase;
+  letter-spacing: 0.18em;
+}
+
+/* Surfaces */
+.surface-light {
+  background: #FBF9F2;
+  color: #0B0F2C;
+}
+
+.surface-dark {
+  background: var(--bg);
+  color: var(--cream);
+}
+
+.card {
+  @apply relative overflow-hidden rounded-2xl border transition-all duration-300;
+}
+
+/* Animations */
+.grain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  pointer-events: none;
+  mix-blend-mode: overlay;
+  opacity: 0.6;
+}
+
+.card-glass {
+  background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01));
+  border: 1px solid rgba(246,241,228,0.08);
+  backdrop-filter: blur(8px);
+}
