@@ -5,7 +5,6 @@ import { whatsappLink } from "@/lib/contact";
 const NAV = [
   { href: "#ecossistema", label: "Ecossistema" },
   { href: "#processo", label: "Processo" },
-  { href: "#cases", label: "Cases" },
   { href: "#clientes", label: "Clientes" },
   { href: "#equipe", label: "Time" },
   { href: "#contato", label: "Contato" },

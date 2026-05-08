@@ -13,7 +13,6 @@ const COLS = [
   {
     title: "Resultados",
     links: [
-      { label: "Cases", href: "#cases" },
       { label: "Clientes", href: "#clientes" },
       { label: "Mídia & TV", href: "#midia" },
     ],

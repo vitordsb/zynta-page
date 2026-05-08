@@ -1,10 +1,8 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
-import Ecosystem from "@/components/Ecosystem";
-import Process from "@/components/Process";
+import Method from "@/components/Method";
 import WhyZynta from "@/components/WhyZynta";
-import Cases from "@/components/Cases";
 import Backstage from "@/components/Backstage";
 import Brands from "@/components/Brands";
 import Media from "@/components/Media";
@@ -21,10 +19,8 @@ export default function Home() {
       <main>
         <Hero />
         <About />
-        <Ecosystem />
-        <Process />
+        <Method />
         <WhyZynta />
-        <Cases />
         <Backstage />
         <Brands />
         <Media />
