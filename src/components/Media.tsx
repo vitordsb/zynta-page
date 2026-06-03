@@ -21,6 +21,7 @@ const CHANNELS: Channel[] = [
     textColor: "#FFFFFF",
     logo: "/midia-logos/globo.png",
     programs: ["Altas Horas", "Mais Você", "Encontro", "Fantástico"],
+    image: "/bastidores/cliente-zynta-encontro-manoel-soares-globo.jpg",
   },
   {
     id: "sbt",
@@ -29,6 +30,7 @@ const CHANNELS: Channel[] = [
     textColor: "#FFFFFF",
     logo: "/midia-logos/sbt.png",
     programs: ["Programa do Ratinho", "Programa da Eliana", "Aqui Agora"],
+    image: "/bastidores/cliente-zynta-encontro-manoel-soares-2.jpg",
   },
   {
     id: "record",
@@ -37,6 +39,7 @@ const CHANNELS: Channel[] = [
     textColor: "#FFFFFF",
     logo: "/midia-logos/record.png",
     programs: ["Programa da Sabrina", "Hoje em Dia", "Domingo Espetacular"],
+    image: "/bastidores/cliente-zynta-programa-tv-bouni-bessa.jpg",
   },
   {
     id: "band",
@@ -45,6 +48,7 @@ const CHANNELS: Channel[] = [
     textColor: "#FFD400",
     logo: "/midia-logos/band.svg",
     programs: ["Os Donos da Bola", "Brasil Urgente", "Faustão na Band"],
+    image: "/bastidores/cliente-zynta-programa-tv-costa-marfim.jpg",
   },
   {
     id: "redevida",

@@ -43,12 +43,21 @@ export const metadata: Metadata = {
     title: "Zynta — Ecossistema de marketing e crescimento digital",
     description:
       "Conectamos estratégia, conteúdo e autoridade para impulsionar negócios.",
+    images: [
+      {
+        url: "/bastidores/cliente-zynta-encontro-manoel-soares-globo.jpg",
+        width: 1275,
+        height: 1422,
+        alt: "Cliente da Zynta com Manoel Soares no programa Encontro da Globo",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Zynta — Ecossistema de marketing",
     description:
       "Conectamos estratégia, conteúdo e autoridade para impulsionar negócios.",
+    images: ["/bastidores/cliente-zynta-encontro-manoel-soares-globo.jpg"],
   },
   robots: { index: true, follow: true },
 };
